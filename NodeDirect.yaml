@@ -1,12 +1,4 @@
 ﻿payload:
-  # ld
-  - PROCESS-NAME,dnplayer.exe
-  - PROCESS-NAME,Ld9BoxHeadless.exe
-  - PROCESS-NAME,Ld9BoxSVC.exe
-  - PROCESS-NAME,ldnews.exe
-  - PROCESS-NAME,ldremote.exe
-  - PROCESS-NAME,ldremoteevent.exe
-  - PROCESS-NAME,ldremoteservice.exe
   # DeskTop
   - PROCESS-NAME,ToDesk.exe
   - DOMAIN-SUFFIX,todesk.com
@@ -14,18 +6,5 @@
   - PROCESS-NAME,AskLink.exe
   - PROCESS-NAME,AskLinkSession.exe
   - DOMAIN-SUFFIX,asklink.com
-  # microsoft
-  - DOMAIN-SUFFIX,microsoft.cn
-  - DOMAIN-SUFFIX,microsoft.com.cn
-  - DOMAIN-SUFFIX,microsoftstore.com.cn
-  - DOMAIN-SUFFIX,xbox.cn
-  - DOMAIN-SUFFIX,msra.cn
-  - DOMAIN-SUFFIX,officeplus.cn
-  - DOMAIN-SUFFIX,o365cn.com
-  - DOMAIN-SUFFIX,azure.cn
-  - DOMAIN-SUFFIX,chinacloudsites.cn
-  - DOMAIN-SUFFIX,chinacloudapp.cn
-  - DOMAIN-SUFFIX,chinacloudapi.cn
-  - DOMAIN-SUFFIX,windows.net
-  - DOMAIN-SUFFIX,trafficmanager.net
+  # Pi Network
   - DST-PORT,31402
