@@ -2,6 +2,7 @@ payload:
   # pi
   - DOMAIN-SUFFIX,minepi.com
   - DOMAIN-SUFFIX,sentry.io
+  - DOMAIN-SUFFIX,socialchain.app
   - PROCESS-NAME,Pi Network.exe
   - DOMAIN-SUFFIX,pi-node.cn
   - DOMAIN-SUFFIX,pi-manager.cn
